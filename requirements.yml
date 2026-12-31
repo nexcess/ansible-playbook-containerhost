@@ -1,10 +1,10 @@
 ---
 
-- src: "git+https://github.com/nexcess/ansible-role-server.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-server.git"
   name: "nexcess.server"
-- src: "git+https://github.com/nexcess/ansible-role-puppet.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-puppet.git"
   name: "nexcess.puppet"
-- src: "git+https://github.com/nexcess/ansible-role-repo-nexcess.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-repo-nexcess.git"
   name: "nexcess.repo"
-- src: "git+https://github.com/nexcess/ansible-role-docker.git"
+- src: "git+ssh://git@github.com/nexcess/ansible-role-docker.git"
   name: "nexcess.docker"
